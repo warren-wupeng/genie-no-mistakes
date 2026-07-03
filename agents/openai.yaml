@@ -1,0 +1,7 @@
+interface:
+  display_name: "Genie No Mistakes"
+  short_description: "Databricks data engineering PR gate"
+  default_prompt: "Use $genie-no-mistakes to validate this Databricks data engineering change and prepare a PR-ready report."
+
+policy:
+  allow_implicit_invocation: true
